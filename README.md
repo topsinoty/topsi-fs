@@ -2,7 +2,7 @@
 
 One module of [topsinoty.com](https://github.com/topsinoty/portfolio), the file system.
 
-It provides `os.files#Files@0.5.0` and calls `os.process#Process@0.5.0`, `os.storage#Storage@0.5.0`, `os.policy#Policy@0.5.0`. Those contracts are all it shares with the system, so a module in any language that provides the same ones can take its place.
+It provides `os.files#Files` and calls `os.process#Process`, `os.storage#Storage`, `os.policy#Policy`. Those contracts are all it shares with the system, so a module in any language that provides the same ones can take its place.
 
 - `contracts/` holds the Smithy file of every contract it uses. It owns `files.smithy`; the others are copies of the released versions, which never change.
 - `manifest.toml` says which of them it provides and calls, and what it needs.
