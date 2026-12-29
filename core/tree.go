@@ -5,7 +5,7 @@ import (
 	"path"
 	"slices"
 
-	"topsinoty.com/lib/go/values"
+	"github.com/topsinoty/topsi-lib/go/values"
 )
 
 type Node struct {

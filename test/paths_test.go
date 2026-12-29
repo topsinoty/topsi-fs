@@ -4,8 +4,8 @@ import (
 	"slices"
 	"testing"
 
-	"topsinoty.com/lib/go/test"
-	"topsinoty.com/modules/fs/core"
+	"github.com/topsinoty/topsi-fs/core"
+	"github.com/topsinoty/topsi-lib/go/test"
 )
 
 func Test_s07_a_path_is_resolved_by_its_text_alone_with_slash_as_the_only_separator(t *testing.T) {

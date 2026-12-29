@@ -3,9 +3,9 @@ package core_test
 import (
 	"testing"
 
-	"topsinoty.com/lib/go/test"
-	"topsinoty.com/lib/go/values"
-	"topsinoty.com/modules/fs/core"
+	"github.com/topsinoty/topsi-fs/core"
+	"github.com/topsinoty/topsi-lib/go/test"
+	"github.com/topsinoty/topsi-lib/go/values"
 )
 
 type disk struct {

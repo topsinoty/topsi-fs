@@ -4,9 +4,9 @@ import (
 	"maps"
 	"testing"
 
-	"topsinoty.com/lib/go/test"
-	"topsinoty.com/lib/go/values"
-	"topsinoty.com/modules/fs/core"
+	"github.com/topsinoty/topsi-fs/core"
+	"github.com/topsinoty/topsi-lib/go/test"
+	"github.com/topsinoty/topsi-lib/go/values"
 )
 
 func damaged() []core.Tree {

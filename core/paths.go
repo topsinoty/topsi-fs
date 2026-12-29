@@ -4,7 +4,7 @@ import (
 	"io/fs"
 	"path"
 
-	"topsinoty.com/lib/go/values"
+	"github.com/topsinoty/topsi-lib/go/values"
 )
 
 const root = "/"

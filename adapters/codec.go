@@ -3,9 +3,9 @@ package adapters
 import (
 	"encoding/base64"
 
-	"topsinoty.com/lib/go/input"
-	"topsinoty.com/lib/go/values"
-	"topsinoty.com/modules/fs/core"
+	"github.com/topsinoty/topsi-fs/core"
+	"github.com/topsinoty/topsi-lib/go/input"
+	"github.com/topsinoty/topsi-lib/go/values"
 )
 
 func encode(tree core.Tree) []byte {

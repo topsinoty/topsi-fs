@@ -3,11 +3,11 @@ package adapters
 import (
 	"go.bytecodealliance.org/cm"
 
-	"topsinoty.com/lib/go/values"
-	"topsinoty.com/lib/go/wire"
-	"topsinoty.com/modules/fs/core"
-	"topsinoty.com/os/share/contracts/call/storage"
-	"topsinoty.com/os/share/contracts/types"
+	"github.com/topsinoty/topsi-fs/bindings/storage"
+	"github.com/topsinoty/topsi-fs/core"
+	"github.com/topsinoty/topsi-lib/go/types"
+	"github.com/topsinoty/topsi-lib/go/values"
+	"github.com/topsinoty/topsi-lib/go/wire"
 )
 
 const (
