@@ -1,12 +1,6 @@
 allow = [
-  { role = 'os.application#Application', target = '/', action = 'Chdir' },
-  { role = 'os.application#Application', target = '/', action = 'List' },
-  { role = 'os.application#Application', target = '/', action = 'Read' },
-  { role = 'os.application#Application', target = '/', action = 'Stat' },
-  { role = 'os.application#Application', target = '/', action = 'Write' },
   { role = 'os.session#Session', target = '/', action = 'Checkpoint' },
   { role = 'os.session#Session', target = '/', action = 'Restore' },
-  { role = 'os.packages#Packages', target = '/', action = 'Read' },
   { role = 'os.program#Program', target = '/', action = 'Chdir' },
   { role = 'os.program#Program', target = '/', action = 'List' },
   { role = 'os.program#Program', target = '/', action = 'Read' },
