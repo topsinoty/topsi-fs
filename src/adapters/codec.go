@@ -3,7 +3,7 @@ package adapters
 import (
 	"encoding/base64"
 
-	"github.com/topsinoty/topsi-fs/core"
+	"github.com/topsinoty/topsi-fs/src/core"
 	"github.com/topsinoty/topsi-lib/go/input"
 	"github.com/topsinoty/topsi-lib/go/values"
 )

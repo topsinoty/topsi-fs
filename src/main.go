@@ -4,8 +4,8 @@ package main
 import (
 	_ "embed"
 
-	"github.com/topsinoty/topsi-fs/adapters"
-	"github.com/topsinoty/topsi-fs/core"
+	"github.com/topsinoty/topsi-fs/src/adapters"
+	"github.com/topsinoty/topsi-fs/src/core"
 )
 
 //go:embed rules.toml

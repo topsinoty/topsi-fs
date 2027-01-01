@@ -1,12 +1,18 @@
 name = "fs"
 version = "0.4.0"
-dependencies = ["libauthpol/policy", "kernel/process", "host/storage"]
+dependencies = ["libauthpol/policy@0.6.0", "kernel/process@0.7.0", "host/storage@0.5.0"]
 exports = []
+system = "host"
 
 [limits]
 memory-bytes = 67108864
 threads = 4
 outstanding-calls = 4
+
+[remotes]
+host = "https://topsinoty.com/assets/system"
+kernel = "https://topsinoty.github.io/topsi-kernel"
+libauthpol = "https://topsinoty.github.io/topsi-libauthpol"
 
 [[needs]]
 target = "os.policy#Policy"

@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/topsinoty/topsi-fs/core"
+	"github.com/topsinoty/topsi-fs/src/core"
 	"github.com/topsinoty/topsi-lib/go/test"
 )
 
