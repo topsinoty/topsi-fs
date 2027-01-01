@@ -1,14 +1,23 @@
-name = 'fs'
-version = '0.4.0'
-imports = ['os.policy#Policy@0.6.0', 'os.process#Process@0.7.0', 'os.storage#Storage@0.5.0']
-exports = ['os.files#Files@0.5.0']
-needs = [
-  { target = 'os.process#Process', action = 'Origin' },
-  { target = 'os.storage#Storage', action = 'Get' },
-  { target = 'os.storage#Storage', action = 'Put' },
-  { target = 'os.policy#Policy', action = 'Check' },
-]
+name = "fs"
+version = "0.4.0"
+dependencies = ["libauthpol/policy", "kernel/process", "host/storage"]
+exports = []
 
+[[needs]]
+target = "os.process#Process"
+action = "Origin"
+
+[[needs]]
+target = "os.storage#Storage"
+action = "Get"
+
+[[needs]]
+target = "os.storage#Storage"
+action = "Put"
+
+[[needs]]
+target = "os.policy#Policy"
+action = "Check"
 [limits]
 memory-bytes = 67108864
 threads = 4
