@@ -3,6 +3,15 @@ version = "0.4.0"
 dependencies = ["libauthpol/policy", "kernel/process", "host/storage"]
 exports = []
 
+[limits]
+memory-bytes = 67108864
+threads = 4
+outstanding-calls = 4
+
+[[needs]]
+target = "os.policy#Policy"
+action = "Check"
+
 [[needs]]
 target = "os.process#Process"
 action = "Origin"
@@ -14,11 +23,3 @@ action = "Get"
 [[needs]]
 target = "os.storage#Storage"
 action = "Put"
-
-[[needs]]
-target = "os.policy#Policy"
-action = "Check"
-[limits]
-memory-bytes = 67108864
-threads = 4
-outstanding-calls = 4
