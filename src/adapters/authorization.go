@@ -3,8 +3,8 @@ package adapters
 import (
 	"go.bytecodealliance.org/cm"
 
-	"github.com/topsinoty/topsi-fs/src/bindings/policy"
-	"github.com/topsinoty/topsi-fs/src/bindings/process"
+	"github.com/topsinoty/topsi-fs/modules/bindings/policy"
+	"github.com/topsinoty/topsi-fs/modules/bindings/process"
 	"github.com/topsinoty/topsi-fs/src/core"
 	"github.com/topsinoty/topsi-lib/go/input"
 	"github.com/topsinoty/topsi-lib/go/types"
